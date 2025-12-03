@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Astrology Insights</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background: linear-gradient(to bottom, #6dc7ff, #005bbb);
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            background: #0A2A5E;
+            width: 350px;
+            padding: 25px;
+            border-radius: 12px;
+            color: white;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            font-size: 14px;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: none;
+            border-radius: 6px;
+            outline: none;
+            font-size: 15px;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 12px;
+            background-color: #56CCF2;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #2D9CDB;
+        }
+    </style>
+</head>
+
+<body>
+
+    <form class="container">
+        <h1>Astrology Insights</h1>
+
+        <label>First Name:</label>
+        <input type="text" placeholder="Enter first name" id="firstname">
+
+        <label>Surname:</label>
+        <input type="text" placeholder="Enter surname" id="surname">
+
+        <label>Date of Birth (Day):</label>
+        <input type="number" placeholder="Day" id="dob">
+
+        <label>Month:</label>
+        <input type="number" placeholder="Month" id="month">
+
+        <label>Year:</label>
+        <input type="number" placeholder="Year" id="year">
+
+        <button type="submit" >Get Insights</button>
+        <h1 id="res"></h1>
+    </form>
+
+</body>
+<script src="./Astrology.js"></script>
+</html>

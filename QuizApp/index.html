@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz App</title>
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        .question {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin: 5px 0;
+        }
+        button {
+            padding: 10px 15px;
+            font-size: 16px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simple Quiz</h1>
+
+    <form>
+        <div class="question">
+            <p>1. What is the chemical symbol for gold?</p>
+            <label><input type="radio" name="q1"> A) Au</label>
+            <label><input type="radio" name="q1"> B) Ag</label>
+            <label><input type="radio" name="q1"> C) Go</label>
+            <label><input type="radio" name="q1"> D) Gd</label>
+        </div>
+
+        <div class="question">
+            <p>2. Which country has the largest population in the world?</p>
+            <label><input type="radio" name="q2"> A) USA</label>
+            <label><input type="radio" name="q2"> B) India</label>
+            <label><input type="radio" name="q2"> C) China</label>
+            <label><input type="radio" name="q2"> D) Russia</label>
+        </div>
+
+        <div class="question">
+            <p>3. Who was the first president of the United States?</p>
+            <label><input type="radio" name="q3"> A) Abraham Lincoln</label>
+            <label><input type="radio" name="q3"> B) George Washington</label>
+            <label><input type="radio" name="q3"> C) Thomas Jefferson</label>
+            <label><input type="radio" name="q3"> D) John Adams</label>
+        </div>
+
+        <div class="question">
+            <p>4. What is the value of (9 × 6)?</p>
+            <label><input type="radio" name="q4"> A) 45</label>
+            <label><input type="radio" name="q4"> B) 52</label>
+            <label><input type="radio" name="q4"> C) 54</label>
+            <label><input type="radio" name="q4"> D) 56</label>
+        </div>
+
+        <div class="question">
+            <p>5. Which planet is known as the “Red Planet”?</p>
+            <label><input type="radio" name="q5"> A) Venus</label>
+            <label><input type="radio" name="q5"> B) Mars</label>
+            <label><input type="radio" name="q5"> C) Jupiter</label>
+            <label><input type="radio" name="q5"> D) Saturn</label>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+    <h1 id="res"></h1>
+</body>
+<script src="./index.js"></script>
+</html>
